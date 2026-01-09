@@ -7,7 +7,7 @@ name = "rooguys"
 version = "1.0.0"
 description = "Official Python SDK for Rooguys API"
 authors = [
-  { name="Rooguys", email="support@rooguys.com" },
+  { name="@mowamed", email="support@rooguys.com" },
 ]
 readme = "README.md"
 requires-python = ">=3.7"
