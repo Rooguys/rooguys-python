@@ -47,6 +47,7 @@ coverage```gitignore
 __pycache__/
 *.py[cod]
 *$py.class
+.pypirc
 
 # Compiled extensions
 *.so
